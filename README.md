@@ -123,7 +123,6 @@ The AWS SDK for Java 1.x supports Java versions from 8 to 17, but may not be upd
 [sdk-license]: https://aws.amazon.com/apache2.0/
 [sdk-website]: https://aws.amazon.com/sdkforjava
 [aws-java-sdk-bom]: https://github.com/aws/aws-sdk-java/tree/master/aws-java-sdk-bom
-[release-notes-catalog]: https://aws.amazon.com/releasenotes/Java?browse=1
 [changes-file]: ./CHANGELOG.md
 [stack-overflow]: https://stackoverflow.com/questions/tagged/aws-java-sdk
 [features]: https://github.com/aws/aws-sdk-java/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature-request%22
